@@ -1,37 +1,42 @@
 <!DOCTYPE html>
-<html>
+<html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>StoryVerse</title>
-<link rel="stylesheet" href="style.css">
+<title>StoryVerse - গল্পের দুনিয়া</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#fff7ed;color:#222}
+header{background:#ff6b35;color:white;padding:20px;text-align:center}
+header h1{margin:0}
+.search{padding:15px;text-align:center}
+.search input{width:90%;max-width:400px;padding:12px;border-radius:20px;border:1px solid #ddd;font-size:16px}
+.cats{text-align:center;padding:0 10px}
+.cats button{padding:8px 16px;margin:5px;border:1px solid #ff6b35;background:white;color:#ff6b35;border-radius:20px;cursor:pointer}
+.cats button.active{background:#ff6b35;color:white}
+#storyList{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:15px;padding:15px}
+.card{border:1px solid #eee;border-radius:12px;overflow:hidden;background:white;box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+.card img{width:100%;height:180px;object-fit:cover}
+.card-body{padding:15px}
+.card-body h3{margin:0 0 5px}
+.card-body p{margin:5px 0;color:#666;font-size:14px}
+.card-body button{background:#ff6b35;color:white;border:none;padding:10px 18px;border-radius:20px;cursor:pointer;margin-top:10px}
+</style>
 </head>
 <body>
-<div class="nav">
-<div class="logo">StoryVerse</div>
-<button onclick="toggleTheme()" id="themeBtn">Dark</button>
+<header>
+<h1>📚 StoryVerse</h1>
+<p>গল্পের দুনিয়ায় স্বাগতম</p>
+</header>
+<div class="search">
+<input id="searchBox" placeholder="গল্প খুঁজুন..." oninput="renderStories()">
 </div>
-
-<div class="hero">
-<h1>Discover Your Next Favorite Story</h1>
-<p>Romance, Horror, Thriller, Islamic - All in one place</p>
-<input id="searchBox" placeholder="Search story, author..." oninput="renderStories()">
-</div>
-
 <div class="cats">
 <button class="active" onclick="setCat('All',this)">All</button>
-<button onclick="setCat('Romance',this)">Romance</button>
-<button onclick="setCat('Horror',this)">Horror</button>
-<button onclick="setCat('Thriller',this)">Thriller</button>
-<button onclick="setCat('Islamic',this)">Islamic</button>
+<button onclick="setCat('Romantic',this)">Romantic</button>
 <button onclick="setCat('Motivational',this)">Motivational</button>
+<button onclick="setCat('Fantasy',this)">Fantasy</button>
 </div>
-
-<h2>Trending Stories</h2>
 <div id="storyList"></div>
-
-<footer>© 2026 StoryVerse</footer>
-
 <script src="stories.js"></script>
 <script src="app.js"></script>
 </body>
