@@ -1,11 +1,38 @@
-// @ts-nocheck
-var ALL_STORIES = [];
-ALL_STORIES.push({id:1,title:"Sesh Chithi",author:"Rahat Ahmed",cat:"Romance",desc:"3 bochor por hotat ekta chithi aslo",img:"https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600",date:"2026-01-10",time:"5 min",text:"Rahat protidin bikale parker benche bose thakto. Aj 3 bochor por Mim er chithi pelo. Chithite lekha chilo - Tumi ekhono oi benche boso? Rahat er chokhe pani chole aslo."});
-ALL_STORIES.push({id:2,title:"Purono Bari",author:"Rakib Hasan",cat:"Horror",desc:"Oi barite rat 12 tar por keu thake na",img:"https://images.unsplash.com/photo-1509557965875-b88c97052f0e?w=600",date:"2026-01-12",time:"4 min",text:"Gramer sesh mathay ekta purono bari chilo. Sobai bolto rate kannar awaj ase. Ekdin Rakib sahos kore rat 12 tay gelo. Giye dekhe ekta biral bose ache."});
-ALL_STORIES.push({id:3,title:"Mojar Biye",author:"Sumi Akter",cat:"Thriller",desc:"Biye barite bor ke niye ja hoilo",img:"https://images.unsplash.com/photo-1519741497674-611481863552?w=600",date:"2026-01-14",time:"3 min",text:"Biyer din borjatri asar por dekha gelo bor e nai. Sobai khujte suru korlo. Pore dekha gelo bor ghumiye geche bathroom e giye."});
-ALL_STORIES.push({id:4,title:"Sotota",author:"Imam Uddin",cat:"Islamic",desc:"Ek gorib loker sototar golpo",img:"https://images.unsplash.com/photo-1519817650390-64a93db51149?w=600",date:"2026-01-15",time:"6 min",text:"Ek gorib lok rastay taka vora bag pelo. Se chaile rekhe dite parto. Kintu se malik ke khuje ferot dilo. Sotota e sobcheye boro sompod."});
-ALL_STORIES.push({id:5,title:"HarNa Mana",author:"Karim Sheikh",cat:"Motivational",desc:"Bar bar fail koreo se har mane nai",img:"https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600",date:"2026-01-16",time:"5 min",text:"Rafiq 3 bar chakrite fail korlo. Sobai bollo tor dara hobe na. Kintu se har mane nai. Protidin sokal 5 tay uthe porto. 4th bar se chakri pelo."});
-ALL_STORIES.push({id:6,title:"H ar Na Mana",author:"Karim Sheikh",cat:"Motivational",desc:"Bar bar fail koreo se har mane nai",img:"https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600",date:"2026-01-16",time:"5 min",text:"Rafiq 3 bar chakrite fail korlo. Sobai bollo tor dara hobe na. Kintu se har mane nai. Protidin sokal 5 tay uthe porto. 4th bar se chakri pelo."});
-ALL_STORIES.push({id:7,title:"Har Na Ma na",author:"Karim Sheikh",cat:"Motivational",desc:"Bar bar fail koreo se har mane nai",img:"https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600",date:"2026-01-16",time:"5 min",text:"Rafiq 3 bar chakrite fail korlo. Sobai bollo tor dara hobe na. Kintu se har mane nai. Protidin sokal 5 tay uthe porto. 4th bar se chakri pelo."});
-ALL_STORIES.push({id:8,title:"Har NaMana",author:"Karim Sheikh",cat:"Motivational",desc:"Bar bar fail koreo se har mane nai",img:"https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600",date:"2026-01-16",time:"5 min",text:"Rafiq 3 bar chakrite fail korlo. Sobai bollo tor dara hobe na. Kintu se har mane nai. Protidin sokal 5 tay uthe porto. 4th bar se chakri pelo."});
-ALL_STORIES.push({id:9,title:"Hara Mana",author:"Karim Sheikh",cat:"Motivational",desc:"Bar bar fail koreo se har mane nai",img:"https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600",date:"2026-01-16",time:"5 min",text:"Rafiq 3 bar chakrite fail korlo. Sobai bollo tor dara hobe na. Kintu se har mane nai. Protidin sokal 5 tay uthe porto. 4th bar se chakri pelo."});
+// StoryVerse - Notun System
+// Notun golpo add korte shudhu nicher moto ekta block copy kore paste koro, ID likhte hobe na
+
+const STORIES_DATA = [
+{
+title:"শেষ চিঠি",
+author:"StoryVerse",
+cat:"Romantic",
+desc:"Ekta chithi ja kokhono pouchay nai",
+img:"https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600",
+date:"2026-12-26",
+time:"4 min",
+text:"অনেক বছর পর রাহাত পুরনো বাক্সটা খুললো। ভিতরে একটা চিঠি ছিল। চিঠিটা তার ছোটবেলার বন্ধু মীমের লেখা। মীম লিখেছিল, তুমি যদি এই চিঠি পাও, তাহলে বুঝবা আমি তোমাকে কতটা মনে রাখছি। রাহাতের চোখে পানি চলে এলো। সে বুঝলো, কিছু ভালোবাসা কখনো হারায় না, শুধু চিঠির ভিতরে জমা থাকে।"
+},
+{
+title:"বাঘ ও শিয়াল",
+author:"StoryVerse",
+cat:"Motivational",
+desc:"বুদ্ধি দিয়ে কিভাবে বাঘকে হারালো শিয়াল",
+img:"https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=600",
+date:"2026-12-27",
+time:"5 min",
+text:"এক গভীর জঙ্গলে এক বাঘ থাকতো। সে ছিল জঙ্গলের রাজা। একদিন বাঘ শিয়ালকে বললো, আমার জন্য হরিণ ধরে আন। শিয়াল বুদ্ধি করে বাঘকে কুয়োর কাছে নিয়ে গেল। কুয়োর পানিতে বাঘ নিজের ছায়া দেখে ভাবলো এটাই অন্য বাঘ। রেগে গিয়ে কুয়োতে ঝাঁপ দিল আর উঠতে পারলো না। শিয়াল বললো, শক্তি দিয়ে না, বুদ্ধি দিয়েই জেতা যায়।"
+},
+{
+title:"হারানো রাজকুমার",
+author:"StoryVerse",
+cat:"Fantasy",
+desc:"এক রাজকুমার যে নিজের রাজ্য ভুলে গিয়েছিল",
+img:"https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600",
+date:"2026-12-27",
+time:"25 min",
+text:"অনেক বছর আগে সোনারপুর নামে একটা রাজ্য ছিল। রাজকুমারের নাম ছিল আরিয়ান। এক জাদুকর তার স্মৃতি কেড়ে নিয়ে তাকে জঙ্গলে ফেলে দিল। জঙ্গলে এক কাঠুরিয়া তাকে মানুষ করলো। বড় হয়ে আরিয়ান নিজের পরিচয় জানতে পারলো। বুদ্ধি দিয়ে জাদুকরকে হারিয়ে সে আবার তার রাজ্য ফিরে পেল। সে বুঝলো, শক্তি দিয়ে নয়, বুদ্ধি আর ভালোবাসা দিয়ে সব জয় করা যায়।"
+}
+];
+
+// Eitar niche hat diba na - ID auto hobe
+const ALL_STORIES = STORIES_DATA.map((s, i) => ({...s, id: i + 1}));
