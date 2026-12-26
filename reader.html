@@ -1,0 +1,26 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading - StoryVerse</title>
+<link rel="stylesheet" href="reader.css">
+</head>
+<body>
+<div class="top">
+<button onclick="goHome()">Back</button>
+<button onclick="toggleBookmark()" id="bmBtn">Bookmark</button>
+</div>
+<div class="box">
+<img id="rImg">
+<h1 id="rTitle"></h1>
+<p id="rMeta"></p>
+<p id="rText"></p>
+</div>
+<div class="nav2">
+<button onclick="prevStory()">Prev</button>
+<button onclick="goHome()">All Stories</button>
+<button onclick="nextStory()">Next</button>
+</div>
+<script src="stories.js"></script>
+<script src="reader.js"></script>
+</body>
+</html>

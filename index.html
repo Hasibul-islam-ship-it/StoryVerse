@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StoryVerse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="nav">
+<div class="logo">StoryVerse</div>
+<button onclick="toggleTheme()" id="themeBtn">Dark</button>
+</div>
+
+<div class="hero">
+<h1>Discover Your Next Favorite Story</h1>
+<p>Romance, Horror, Thriller, Islamic - All in one place</p>
+<input id="searchBox" placeholder="Search story, author..." oninput="renderStories()">
+</div>
+
+<div class="cats">
+<button class="active" onclick="setCat('All',this)">All</button>
+<button onclick="setCat('Romance',this)">Romance</button>
+<button onclick="setCat('Horror',this)">Horror</button>
+<button onclick="setCat('Thriller',this)">Thriller</button>
+<button onclick="setCat('Islamic',this)">Islamic</button>
+<button onclick="setCat('Motivational',this)">Motivational</button>
+</div>
+
+<h2>Trending Stories</h2>
+<div id="storyList"></div>
+
+<footer>© 2026 StoryVerse</footer>
+
+<script src="stories.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
