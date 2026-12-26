@@ -1,4 +1,3 @@
-// @ts-nocheck
 var currentCat = "All";
 function renderStories(){
 var q = document.getElementById("searchBox").value.toLowerCase();
@@ -13,6 +12,7 @@ html = html + "<div class='card-body'>";
 html = html + "<h3>"+s.title+"</h3>";
 html = html + "<p>By "+s.author+" | "+s.cat+" | "+s.time+"</p>";
 html = html + "<p>"+s.desc+"</p>";
+html = html + "<p>"+s.text+"</p>";
 html = html + "<button onclick='openStory("+s.id+")'>Read Story</button>";
 html = html + "</div></div>";
 }
@@ -28,8 +28,5 @@ renderStories();
 }
 function openStory(id){
 window.location.href = "reader.html?id=" + id;
-}
-function toggleTheme(){
-document.body.classList.toggle("dark");
 }
 renderStories();
